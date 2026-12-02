@@ -1,4 +1,4 @@
-Play my CSE 110 educational game!
+**Play my CSE 110 educational game!**
 
 
 ![preview of cse 110 game](./minigame_comb_lock.png)
